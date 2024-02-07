@@ -1,4 +1,4 @@
-Experienced San Antonio Drug Possession Lawyer - Mario Del Prado
+### Experienced San Antonio Drug Possession Lawyer - Mario Del Prado
 
 Are you facing drug possession charges in San Antonio, TX? Mario Del Prado, a seasoned criminal defense attorney, brings over 35 years of expertise to the table, specializing in defending individuals against a spectrum of charges, from capital murder to sex offenses. As a certified Criminal Law Expert by the Texas Board of Legal Specialization, Mario Del Prado is among the less than 1% of all Texas lawyers with this prestigious designation. When your future is on the line, entrust your case to a battle-tested litigator who is recognized by judges, prosecutors, and peers as an expert in the field.
 
